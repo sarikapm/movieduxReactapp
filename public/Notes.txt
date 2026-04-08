@@ -1,0 +1,62 @@
+npm - node package manager
+dom - doc obj model
+
+
+
+
+we can access the files directly under public folder --->>   http://localhost:3000/logo512.png 
+                                                             http://localhost:3000/favicon.ico
+                                                             http://localhost:3000/logo192.png 
+
+
+Assignment - React State
+Welcome to this coding exercise!
+
+Your task is to create a Books component that uses state to store books.
+Here the books state should be a string array with 3(!) book titles.
+The books component should render the state content (book list) in an <ul> (unordered list).
+Tip: use the map function to create multiple <li> for this <ul>
+Finally render your new component in the app component.
+Enjoy!
+
+import React, { useState, useEffect } from 'react';
+
+// Tip 1: Remember to use the useState hook to create your state.
+// Tip 2: Initialize your state with a list of 3(!) book titles as strings.
+
+export default function Books() {
+  // Tip 3: Define your state here using useState.
+  const [books, setBooks] = useState(['a','b','c']);
+  
+  
+  return (
+    <div>
+      {/* Tip 4: Use the map function to render your list of books within a <ul>. */}
+      <h1>Books list goes here</h1>
+      <ul>
+      {books.map((book, index) =>
+      <li key={index}> {book} </li>
+      )}
+      </ul>
+    </div>
+  );
+}
+
+
+Router - a library to navigate btw the pages or components without reloading the entire application
+To install react-router-dom package - npm install react-router-dom@6.22.3
+we shld import {BrowserRouter, Routes , Route, Link} from 'react-router-dom';
+Inside A ROUTER, we will have Routes  (ROUTER ---> Routes )
+Combining both navigation and routes will result in a router configuration.
+Route consist of path(url) and the element that we want to show on that pages
+we have to install react-router-dom package to import router
+Use Routes to configure the routing
+Use link to navigate the user
+
+
+
+Now to add watch list component, we will add this component in APp.js 
+
+
+
+
